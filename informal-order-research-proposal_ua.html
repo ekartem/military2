@@ -29,7 +29,7 @@ body {
     radial-gradient(circle at 12% 8%, rgba(255, 255, 255, 0.70), transparent 30rem),
     var(--canvas);
   font-family: Calibri, "Segoe UI", Arial, sans-serif;
-  font-size: 17px;
+  font-size: 19px;
   line-height: 1.58;
 }
 main.document {
@@ -131,7 +131,7 @@ th, td {
 th { color: var(--accent-dark); font-weight: 700; }
 tbody tr:nth-child(even) { background: #fafaf5; }
 @media (max-width: 760px) {
-  body { font-size: 16px; }
+  body { font-size: 18px; }
   main.document { width: 100%; margin: 0; padding: 34px 20px 54px; border: 0; border-radius: 0; }
   .document-figure { margin-inline: -8px; padding: 9px; }
 }
@@ -159,6 +159,8 @@ tbody tr:nth-child(even) { background: #fafaf5; }
 .site-bar .lang-opt[aria-current] { color:#fff; background:var(--accent); }
 @media print { .site-bar { display:none; } }
 a { overflow-wrap:anywhere; }
+/* type-scale-112 */
+@media screen { html { font-size:112.5%; } }
 </style>
 </head>
 <body>
