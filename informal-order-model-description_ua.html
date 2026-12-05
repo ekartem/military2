@@ -135,9 +135,24 @@ tbody tr:nth-child(even) td { background: #fafaf5; }
   .document-figure img.diagram { min-width: 0; }
   a { color: inherit; text-decoration: none; }
 }
-  </style>
+  .site-bar { width:min(1080px,calc(100% - 32px)); margin:20px auto 0; display:flex; align-items:center; justify-content:space-between; gap:14px; font-size:.9rem; }
+.site-bar > a { color:var(--accent); font-weight:700; white-space:nowrap; text-decoration:none; }
+.site-bar > a:hover { text-decoration:underline; }
+.site-bar .lang-switch { display:inline-flex; gap:3px; padding:3px; background:#fff; border:1px solid var(--line); border-radius:999px; }
+.site-bar .lang-opt { display:inline-flex; min-width:58px; min-height:30px; align-items:center; justify-content:center; padding:0 13px; color:var(--accent); border-radius:999px; font-size:.75rem; font-weight:800; letter-spacing:.08em; text-transform:uppercase; text-decoration:none; }
+.site-bar .lang-opt:hover { background:var(--accent-soft); }
+.site-bar .lang-opt[aria-current] { color:#fff; background:var(--accent); }
+@media print { .site-bar { display:none; } }
+</style>
 </head>
 <body>
+<nav class="site-bar" aria-label="Навігація документа">
+  <a href="index_ua.html">← Огляд</a>
+  <div class="lang-switch" role="group" aria-label="Мова">
+    <a class="lang-opt" href="informal-order-model-description_en.html" hreflang="en" lang="en" title="English">EN</a>
+    <a class="lang-opt" href="informal-order-model-description_ua.html" hreflang="uk" lang="uk" title="Українська" aria-current="page">UA</a>
+  </div>
+</nav>
   <article class="document">
 <h1 id="модель-динаміка-неформального-порядку-наративний-опис">Модель «Динаміка неформального порядку»: наративний опис</h1>
 

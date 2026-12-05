@@ -63,15 +63,21 @@ h1 {
   letter-spacing: -0.035em;
   text-wrap: balance;
 }
-.lang-switch { display:flex; width:max-content; gap:3px; margin:0 0 18px auto; padding:3px; background:#fff; border:1px solid var(--line); border-radius:999px; }
+.top-bar { display:flex; align-items:center; justify-content:space-between; gap:12px; margin:0 0 20px; }
+.back-link { color:var(--accent-dark); font-weight:700; text-decoration:none; }
+.back-link:hover { text-decoration:underline; }
+.back-link:focus-visible { outline:3px solid var(--focus); outline-offset:3px; }
+.lang-switch { display:flex; width:max-content; gap:3px; margin:0; padding:3px; background:#fff; border:1px solid var(--line); border-radius:999px; }
 .lang-opt { display:inline-flex; min-width:56px; min-height:29px; align-items:center; justify-content:center; padding:0 13px; color:var(--accent-dark); text-decoration:none; border-radius:999px; font-size:.78rem; font-weight:800; line-height:1.1; letter-spacing:.08em; text-transform:uppercase; }
 .lang-opt:hover { background:var(--accent-soft); }
 .lang-opt[aria-current] { color:#fff; background:var(--accent); }
 .lang-opt:focus-visible { outline:3px solid var(--focus); outline-offset:2px; }
 .landing-intro { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:24px; align-items:start; margin:30px 0 0; text-align:left; }
-.landing-abstract { margin:0; font-size:.95rem; line-height:1.58; }
+.landing-abstract { font-size:1rem; line-height:1.58; }
+.landing-abstract p { margin:0; }
+.landing-abstract p + p { margin-top:14px; }
 .landing-thumb { display:block; width:170px; height:auto; margin:4px 0 0; padding:6px; background:#fff; border:1px solid var(--line); border-radius:10px; }
-@media (max-width:560px) { .lang-switch{margin:0 auto 18px} .landing-intro{grid-template-columns:1fr; gap:14px} .landing-thumb{grid-row:1; width:150px; margin:0 auto} }
+@media (max-width:560px) { .landing-intro{grid-template-columns:1fr; gap:14px} .landing-thumb{grid-row:1; width:150px; margin:0 auto} }
 .doc-byline { display: grid; gap: 2px; max-width: 520px; margin: 22px auto 0; color: var(--muted); font-size: 0.82rem; line-height: 1.45; }
 .doc-byline .byline-name { font-weight: 700; }
 .doc-byline .byline-copy { margin-top: 3px; font-size: 0.75rem; }
@@ -159,7 +165,9 @@ h1 {
   .document-group { grid-template-columns: 1fr; }
   .resource-link--primary { width: 100%; }
 }
-@media (min-width:561px) { html{font-size:112.5%} .landing-card{width:min(100%,880px)} h1{font-size:clamp(2.15rem,5.4vw,3.6rem)} .eyebrow{font-size:.78rem} .doc-byline{font-size:.88rem} .doc-byline .byline-copy{font-size:.82rem} .language-label{font-size:.76rem} .narration-btn{font-size:.84rem} .narration-time{font-size:.8rem} }
+.eyebrow{font-size:.8rem} .doc-byline{font-size:.92rem} .doc-byline .byline-copy{font-size:.86rem} .back-link{font-size:.92rem} .lang-opt{font-size:.8rem} .narration-btn{font-size:.86rem} .narration-time{font-size:.82rem}
+@media (min-width:561px) { html{font-size:125%} .landing-card{width:min(100%,1000px)} h1{font-size:clamp(2.1rem,4.8vw,3.1rem)} }
+@media (max-width:560px) { html{font-size:106.25%} }
 .document-group { align-items:start; }
 .document-link { min-height:64px; }
 .document-link .document-title { margin-top:0; }
@@ -174,9 +182,12 @@ h1 {
 </head>
 <body>
   <main class="landing-card" aria-labelledby="page-title">
-    <div class="lang-switch" role="group" aria-label="Мова">
-      <a class="lang-opt" href="index.html" hreflang="en" lang="en" title="English">EN</a>
-      <a class="lang-opt" href="index_ua.html" hreflang="uk" lang="uk" title="Українська" aria-current="page">UA</a>
+    <div class="top-bar">
+      <a class="back-link" href="https://ekartem.github.io/site/index_ua.html">← На головну</a>
+      <div class="lang-switch" role="group" aria-label="Мова">
+        <a class="lang-opt" href="index.html" hreflang="en" lang="en" title="English">EN</a>
+        <a class="lang-opt" href="index_ua.html" hreflang="uk" lang="uk" title="Українська" aria-current="page">UA</a>
+      </div>
     </div>
     <p class="eyebrow">Дослідницька програма · Динаміка неформального порядку</p>
     <h1 id="page-title">Неписані правила підрозділу</h1>
@@ -186,17 +197,21 @@ h1 {
       <span class="byline-copy">Серпень 2026 року</span>
     </p>
     <div class="landing-intro">
-      <p class="landing-abstract">Від 2022 року в одних підрозділах служать військовослужбовці за контрактом і мобілізовані цивільні, а їхнє повсякдення регулюють два набори правил: формальні й неписані. Програма з’ясовує, як психологічній службі виявляти неписані правила підрозділу та впливати на них, не завдаючи шкоди людям, яким вони допомагають. Агентна модель відтворює сім неформальних правил, п’ять захисних і два шкідливі. Військовослужбовці дотримуються кожного правила через страх покарання, переконаність у його правильності або за звичкою, а психологічна служба може підтримати правило, формалізувати його або протидіяти йому. Модель працює, але її результати ще не є висновками про реальні підрозділи. У моделі кругова порука особливо нестійка, на звичку вплинути найважче, а час втручання може важити не менше, ніж саме втручання. Для калібрування моделі заплановано 8–15 інтерв’ю.</p>
+      <div class="landing-abstract">
+        <p>Від 2022 року в одних підрозділах служать військовослужбовці за контрактом і мобілізовані цивільні, а їхнє повсякдення регулюють два набори правил: формальні й неписані. Програма з’ясовує, як психологічній службі виявляти неписані правила підрозділу та впливати на них, не завдаючи шкоди людям, яким вони допомагають. Агентна модель відтворює сім неформальних правил, п’ять захисних і два шкідливі. Військовослужбовці дотримуються кожного правила через страх покарання, переконаність у його правильності або за звичкою, а психологічна служба може підтримати правило, формалізувати його або протидіяти йому.</p>
+        <p><strong>Основні висновки</strong> поки що стосуються моделі, а не реальних підрозділів: кругова порука особливо нестійка, на звичку вплинути найважче, а час втручання може важити не менше, ніж саме втручання. Для калібрування моделі заплановано 8–15 інтерв’ю.</p>
+      </div>
       <img class="landing-thumb" src="thumb.svg" alt="Схема: правило виникає, поширюється, потрапляє до писаного порядку і лишається на папері">
     </div>
     <nav class="resource-links" aria-label="Модель і документи">
       <a class="resource-link resource-link--primary" href="model_v21.html">Запустити модель</a>
       <div class="document-groups">
-        <div class="document-group" role="group" aria-label="Документи">
+        <div class="document-group cols-3" role="group" aria-label="Документи">
           <a class="document-link" href="informal-order-simple_ua.html"><span class="document-title">Версія простою мовою</span></a>
           <a class="document-link" href="informal-order-research-proposal_ua.html"><span class="document-title">Дослідницька пропозиція</span></a>
           <a class="document-link" href="informal-order-model-description_ua.html"><span class="document-title">Опис моделі</span></a>
           <a class="document-link" href="informal%20order%20presentation%20v1.pdf"><span class="document-title">Презентація (PDF)</span></a>
+          <a class="document-link" href="https://youtu.be/TPPExd5o4_g" target="_blank" rel="noopener"><span class="document-title">Відео</span></a>
         </div>
       </div>
     </nav>
