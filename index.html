@@ -63,6 +63,10 @@ h1 {
   letter-spacing: -0.035em;
   text-wrap: balance;
 }
+.doc-byline { display: grid; gap: 2px; max-width: 520px; margin: 22px auto 0; color: var(--muted); font-size: 0.82rem; line-height: 1.45; }
+.doc-byline .byline-name { font-weight: 700; }
+.doc-byline .byline-copy { margin-top: 3px; font-size: 0.75rem; }
+.doc-byline a { color: var(--accent-dark); }
 .resource-links { display: grid; justify-items: center; gap: 20px; margin-top: clamp(32px, 5vw, 44px); }
 .document-groups { display: grid; width: 100%; gap: 12px; }
 .document-group {
@@ -74,6 +78,7 @@ h1 {
   border: 1px solid var(--line);
   border-radius: 14px;
 }
+.document-group--single { grid-template-columns: 1fr; }
 .document-link {
   display: grid;
   min-height: 82px;
@@ -157,6 +162,11 @@ h1 {
   <main class="landing-card" aria-labelledby="page-title">
     <p class="eyebrow">Research program · Informal Order Dynamics</p>
     <h1 id="page-title">Unwritten Rules of the Unit</h1>
+    <p class="doc-byline">
+      <span class="byline-name">Artem Serdyuk</span>
+      <span class="byline-affil">Zhytomyr Polytechnic State University · National University of Kyiv-Mohyla Academy · <a href="mailto:a.serdiuk@ukma.edu.ua">a.serdiuk@ukma.edu.ua</a></span>
+      <span class="byline-copy">August 2026</span>
+    </p>
 
     <nav class="resource-links" aria-label="Research and model resources in English and Ukrainian">
       <a class="resource-link resource-link--primary" href="model_v21.html">Run the model</a>
@@ -181,6 +191,13 @@ h1 {
           <a class="document-link" href="informal-order-model-description_ua.html" hreflang="uk" lang="uk">
             <span class="language-label">Українська</span>
             <span class="document-title">Опис моделі</span>
+          </a>
+        </div>
+
+        <div class="document-group document-group--single" role="group" aria-label="Presentation in Ukrainian">
+          <a class="document-link" href="informal%20order%20presentation%20v1.pdf" hreflang="uk" lang="uk">
+            <span class="language-label">Українська</span>
+            <span class="document-title">Презентація (PDF)</span>
           </a>
         </div>
       </div>
